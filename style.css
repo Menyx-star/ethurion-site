@@ -68,14 +68,13 @@ h3 { font-size: 22px; }
 
 /* Product feature */
 .product { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
-.product-logo { width: 260px; margin: 0 0 18px; }
 .ticks { list-style: none; padding: 0; margin: 0 0 26px; }
 .ticks li { padding-left: 30px; position: relative; margin: 0 0 10px; }
 .ticks li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 16px; height: 16px; border-radius: 50%; background: var(--purple); box-shadow: inset 0 0 0 4px #e9e2f4; }
 .status { display: inline-block; background: #ece6f5; color: var(--purple); font-weight: 700; font-size: 14px; border-radius: 999px; padding: 6px 14px; margin: 0 0 16px; }
 
 /* Videos */
-.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); gap: 26px; justify-content: center; }
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 320px)); gap: 26px; justify-content: center; align-items: start; }
 .video-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
 .video-card video { width: 100%; aspect-ratio: 9 / 16; background: #000; border-radius: 12px; object-fit: contain; display: block; }
 .video-card h3 { margin: 14px 0 4px; font-size: 20px; }
@@ -127,9 +126,9 @@ section[id] { scroll-margin-top: 140px; }
 
 /* Round 2 */
 .wordmark { font-size: 28px; }
-.presents { text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; color: var(--purple); font-size: 22px; margin: 0 0 18px; }
+.presents { text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; color: var(--purple); font-size: 32px; line-height: 1.2; margin: 0 0 22px; }
 .logo-heading { margin: 0 0 18px; line-height: 0; }
-.product-logo { width: 100%; max-width: 440px; height: auto; margin: 0; }
+.product-logo { width: 100%; max-width: 440px; height: auto !important; aspect-ratio: 1600 / 847; object-fit: contain; margin: 0; }
 .bossd-hero .product-logo { max-width: 520px; }
 
 /* Phones */
@@ -140,7 +139,7 @@ section[id] { scroll-margin-top: 140px; }
   .wordmark { font-size: 26px; }
   .site-nav { gap: 0 18px; }
   .site-nav a { font-size: 15px; padding: 8px 0; }
-  .presents { font-size: 17px; margin-bottom: 14px; }
+  .presents { font-size: 22px; margin-bottom: 16px; }
   .bossd-hero { padding-top: 28px; }
   .bossd-hero .product-logo, .product-logo { max-width: 100%; }
   .lead { font-size: 18px; }
