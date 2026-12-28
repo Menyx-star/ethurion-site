@@ -126,7 +126,7 @@ section[id] { scroll-margin-top: 140px; }
 
 /* Round 2 */
 .wordmark { font-size: 28px; }
-.presents { text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; color: var(--purple); font-size: 32px; line-height: 1.2; margin: 0 0 22px; }
+.presents { letter-spacing: 0; font-weight: 700; color: var(--purple); font-size: 32px; line-height: 1.2; margin: 0 0 22px; }
 .logo-heading { margin: 0 0 18px; line-height: 0; }
 .product-logo { width: 100%; max-width: 440px; height: auto !important; aspect-ratio: 1600 / 847; object-fit: contain; margin: 0; }
 .bossd-hero .product-logo { max-width: 520px; }
